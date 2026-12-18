@@ -1,30 +1,30 @@
 class Ferry < Formula
   desc "Sync folders between computers over Tailscale or SSH"
   homepage "https://github.com/kulichevskiy/ferry"
-  version "0.3.0"
+  version "0.3.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/kulichevskiy/ferry/releases/download/v0.3.0/ferry-v0.3.0-darwin-arm64.zip"
-      sha256 "7b1c97c51c1306d47503dd3c0c50d3663b23a7b7e1fd0def94d07dfe3b75f1ce"
+      url "https://github.com/kulichevskiy/ferry/releases/download/v0.3.1/ferry-v0.3.1-darwin-arm64.zip"
+      sha256 "0ec9f8f31bc980b973b78c1627b4aead1de5b7ce20a8e3e0e3130c7648baf91f"
     end
 
     on_intel do
-      url "https://github.com/kulichevskiy/ferry/releases/download/v0.3.0/ferry-v0.3.0-darwin-amd64.zip"
-      sha256 "82161023377261aedf2aa9fc8ec45cb2e7d0d0208eb15cc1d5b43c07a27065f6"
+      url "https://github.com/kulichevskiy/ferry/releases/download/v0.3.1/ferry-v0.3.1-darwin-amd64.zip"
+      sha256 "199d99e9d446d754f0441d33b243982b6efe335f6d0fdfd90f53937f4ecf7915"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/kulichevskiy/ferry/releases/download/v0.3.0/ferry-v0.3.0-linux-arm64.zip"
-      sha256 "e4a10c23259ed4a694421f40a548375618e88f0ddd25f2c15a0852543cd0bfed"
+      url "https://github.com/kulichevskiy/ferry/releases/download/v0.3.1/ferry-v0.3.1-linux-arm64.zip"
+      sha256 "35485e7a98faa3ecc275184206cedf9282d540f6c95be7060f8a633722ec9ae7"
     end
 
     on_intel do
-      url "https://github.com/kulichevskiy/ferry/releases/download/v0.3.0/ferry-v0.3.0-linux-amd64.zip"
-      sha256 "934bb8e0214c4c9c0890eefa943df65b706299f7adfad91a6bdab99921219047"
+      url "https://github.com/kulichevskiy/ferry/releases/download/v0.3.1/ferry-v0.3.1-linux-amd64.zip"
+      sha256 "d3ec87f94367eb3a1706af963f02375810856a6d790d62da7c316c3ee034b013"
     end
   end
 
